@@ -6,18 +6,14 @@
 html,body{margin:0;height:100%;background:#111;overflow:hidden;font-family:system-ui,sans-serif;touch-action:manipulation}
 #wrap{height:100%;height:100dvh;display:flex;align-items:center;justify-content:center;padding:70px 10px 52px;box-sizing:border-box}
 #book{margin:0 auto}
+#wrap{touch-action:none}
+#stage{width:100%;height:100%;display:flex;align-items:center;justify-content:center;transform-origin:0 0;will-change:transform}
 .page{background:#1b1b1b;overflow:hidden}
 .page img{width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none;pointer-events:none}
 #bar{position:fixed;bottom:8px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:12px;color:#fff;font-size:14px}
 #bar button{height:38px;min-width:38px;border-radius:19px;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:18px;cursor:pointer;padding:0 10px}
 #count{background:rgba(0,0,0,.6);padding:4px 12px;border-radius:999px}
 #hint{position:fixed;top:72px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.7);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px;transition:opacity .6s;pointer-events:none;white-space:nowrap}
-#zoom{position:fixed;inset:0;background:#000;display:none;z-index:50;overflow:hidden;touch-action:none}
-#zoom.open{display:block}
-#zimg{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none}
-#zclose{position:fixed;top:10px;right:10px;z-index:51;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.25);color:#fff;font-size:24px}
-#zbar{position:fixed;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:12px;z-index:51}
-#zbar button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.25);color:#fff;font-size:24px}
 
 html,body{background:#000}
 #top{position:fixed;top:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:center;z-index:20;background:#000}
@@ -50,7 +46,7 @@ html,body{background:#000}
 <li><button data-p="12"><span>13</span>Bubble tea 1–14</button></li>
 <li><button data-p="13"><span>14</span>Bubble tea 15–27</button></li>
 </ul></nav></div>
-<div id="wrap"><div id="book">
+<div id="wrap"><div id="stage"><div id="book">
 <div class="page"><img src="pages/page-01.jpg" alt="Jelovnik, stranica 1"></div>
 <div class="page"><img src="pages/page-02.jpg" alt="Jelovnik, stranica 2"></div>
 <div class="page"><img src="pages/page-03.jpg" alt="Jelovnik, stranica 3"></div>
@@ -65,11 +61,9 @@ html,body{background:#000}
 <div class="page"><img src="pages/page-12.jpg" alt="Jelovnik, stranica 12"></div>
 <div class="page"><img src="pages/page-13.jpg" alt="Jelovnik, stranica 13"></div>
 <div class="page"><img src="pages/page-14.jpg" alt="Jelovnik, stranica 14"></div>
-</div></div>
-<div id="hint">Listajte prstom ← → · Dodirnite stranicu za zumiranje</div>
-<div id="bar"><button id="prev" aria-label="Prethodna stranica">‹</button><span id="count">1 / 14</span><button id="next" aria-label="Sljedeća stranica">›</button><button id="zoombtn" aria-label="Zumiraj">🔍</button></div>
-<div id="zoom"><img id="zimg" alt=""><button id="zclose" aria-label="Zatvori">✕</button>
-<div id="zbar"><button id="zout" aria-label="Smanji">−</button><button id="zin" aria-label="Povećaj">+</button></div></div>
+</div></div></div>
+<div id="hint">Listajte prstom ← → · Zumirajte s dva prsta</div>
+<div id="bar"><button id="prev" aria-label="Prethodna stranica">‹</button><span id="count">1 / 14</span><button id="next" aria-label="Sljedeća stranica">›</button></div>
 <script src="vendor/page-flip.browser.js"></script>
 <script>
 const $ = id => document.getElementById(id);
@@ -104,76 +98,61 @@ T.onclick = e => {
   if (b) { book.turnToPage(+b.dataset.p); upd(); }
 };
 
-// ---- zoom viewer: pinch, drag, double-tap, +/- ----
-const Z = $('zoom'), img = $('zimg');
-let s = 1, minS = 1, x = 0, y = 0;
-function apply() {
-  const W = innerWidth, H = innerHeight, w = img.naturalWidth * s, h = img.naturalHeight * s;
-  x = w <= W ? (W - w) / 2 : Math.min(0, Math.max(W - w, x));
-  y = h <= H ? (H - h) / 2 : Math.min(0, Math.max(H - h, y));
-  img.style.transform = `translate(${x}px,${y}px) scale(${s})`;
+// ---- two-finger pinch zoom directly on the page ----
+const W = $('wrap'), S = $('stage');
+let zs = 1, zx = 0, zy = 0, pinch = null, pan = null, lastTap = 0, firstTouch = null;
+function zApply() {
+  const w = S.clientWidth, h = S.clientHeight;
+  if (zs <= 1.01) { zs = 1; zx = 0; zy = 0; }
+  zx = Math.min(0, Math.max(w - w * zs, zx));
+  zy = Math.min(0, Math.max(h - h * zs, zy));
+  S.style.transform = zs === 1 ? '' : `translate(${zx}px,${zy}px) scale(${zs})`;
 }
 function zoomAt(ns, cx, cy) {
-  ns = Math.max(minS, Math.min(minS * 6, ns));
-  x = cx - (cx - x) * ns / s; y = cy - (cy - y) * ns / s; s = ns; apply();
+  const r = W.getBoundingClientRect(); cx -= r.left; cy -= r.top;
+  ns = Math.max(1, Math.min(5, ns));
+  zx = cx - (cx - zx) * ns / zs; zy = cy - (cy - zy) * ns / zs; zs = ns; zApply();
 }
-function fit() { minS = s = Math.min(innerWidth / img.naturalWidth, innerHeight / img.naturalHeight); x = y = 0; apply(); }
-function openZoom(i) {
-  img.onload = () => { fit(); if (img.naturalWidth > img.naturalHeight && innerWidth < innerHeight) zoomAt(minS * 2, 0, innerHeight / 2); };
-  img.src = srcs[i]; Z.classList.add('open');
+function resetZoom() { zs = 1; zApply(); }
+function cancelFlipTouch() {
+  // tell the page-turn library the first finger was lifted where it started, so no page turns
+  if (!firstTouch) return;
+  const ev = new Event('touchend');
+  Object.defineProperty(ev, 'changedTouches', { value: [firstTouch] });
+  window.dispatchEvent(ev);
+  firstTouch = null;
 }
-function currentIndex(clientX) {
-  const i = book.getCurrentPageIndex();
-  if (book.getOrientation() === 'landscape' && clientX !== undefined) {
-    if (clientX > innerWidth / 2 && i + 1 < total) return i + 1;
+const mid = t => ({ x: (t[0].clientX + t[1].clientX) / 2, y: (t[0].clientY + t[1].clientY) / 2, d: Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY) });
+W.addEventListener('touchstart', e => {
+  if (e.touches.length === 1 && zs === 1) { const t = e.touches[0]; firstTouch = { clientX: t.clientX, clientY: t.clientY }; return; }
+  e.stopPropagation(); e.preventDefault();
+  if (e.touches.length >= 2) { cancelFlipTouch(); pinch = mid(e.touches); pan = null; }
+  else { const t = e.touches[0]; pan = { x: t.clientX, y: t.clientY };
+    const now = Date.now(); if (now - lastTap < 300) { resetZoom(); lastTap = 0; } else lastTap = now; }
+}, { capture: true, passive: false });
+W.addEventListener('touchmove', e => {
+  if (!pinch && !pan) return;
+  e.stopPropagation(); e.preventDefault();
+  if (e.touches.length >= 2 && pinch) {
+    const m = mid(e.touches);
+    zx += m.x - pinch.x; zy += m.y - pinch.y;
+    zoomAt(zs * m.d / pinch.d, m.x, m.y); pinch = m;
+  } else if (pan && e.touches.length === 1) {
+    const t = e.touches[0]; zx += t.clientX - pan.x; zy += t.clientY - pan.y; pan = { x: t.clientX, y: t.clientY }; zApply();
   }
-  return i;
-}
-$('zoombtn').onclick = () => openZoom(currentIndex());
-$('zclose').onclick = () => Z.classList.remove('open');
-$('zin').onclick = () => zoomAt(s * 1.6, innerWidth / 2, innerHeight / 2);
-$('zout').onclick = () => zoomAt(s / 1.6, innerWidth / 2, innerHeight / 2);
-addEventListener('resize', () => { if (Z.classList.contains('open')) fit(); });
-Z.addEventListener('wheel', e => { e.preventDefault(); zoomAt(s * (e.deltaY < 0 ? 1.15 : 1 / 1.15), e.clientX, e.clientY); }, { passive: false });
-let pts = new Map(), last = null, lastTap = 0;
-Z.addEventListener('pointerdown', e => { if (e.target.tagName === 'BUTTON') return; Z.setPointerCapture(e.pointerId); pts.set(e.pointerId, e); last = null; });
-Z.addEventListener('pointermove', e => {
-  if (!pts.has(e.pointerId)) return;
-  const prev = pts.get(e.pointerId); pts.set(e.pointerId, e);
-  if (pts.size === 1) { x += e.clientX - prev.clientX; y += e.clientY - prev.clientY; apply(); }
-  else if (pts.size === 2) {
-    const [a, b] = [...pts.values()];
-    const d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY), cx = (a.clientX + b.clientX) / 2, cy = (a.clientY + b.clientY) / 2;
-    if (last) { x += cx - last.cx; y += cy - last.cy; zoomAt(s * d / last.d, cx, cy); }
-    last = { d, cx, cy };
-  }
-});
-function up(e) {
-  if (!pts.has(e.pointerId)) return;
-  pts.delete(e.pointerId); last = null;
-  if (e.type === 'pointerup' && pts.size === 0) {
-    const now = Date.now();
-    if (now - lastTap < 300) { zoomAt(s > minS * 1.2 ? minS : minS * 2.5, e.clientX, e.clientY); lastTap = 0; } else lastTap = now;
-  }
-}
-Z.addEventListener('pointerup', up); Z.addEventListener('pointercancel', up);
-
-// tap on a page (no swipe) opens the zoom viewer
-let t0 = null;
-$('wrap').addEventListener('touchstart', e => { const t = e.touches[0]; t0 = e.touches.length === 1 ? { x: t.clientX, y: t.clientY, time: Date.now() } : null; }, { capture: true, passive: true });
-$('wrap').addEventListener('touchend', e => {
-  const t = e.changedTouches[0];
-  if (t0 && Math.hypot(t.clientX - t0.x, t.clientY - t0.y) < 10 && Date.now() - t0.time < 400 && book.getState() === 'read') openZoom(currentIndex(t.clientX));
-  t0 = null;
+}, { capture: true, passive: false });
+W.addEventListener('touchend', e => {
+  if (!pinch && !pan) return;
+  e.stopPropagation();
+  if (e.touches.length === 1 && zs > 1) { const t = e.touches[0]; pan = { x: t.clientX, y: t.clientY }; pinch = null; }
+  else if (e.touches.length === 0) { pinch = null; pan = null; }
 }, { capture: true, passive: true });
-let m0 = null;
-$('wrap').addEventListener('mousedown', e => m0 = { x: e.clientX, y: e.clientY }, true);
-$('wrap').addEventListener('mouseup', e => {
-  if (m0 && Math.hypot(e.clientX - m0.x, e.clientY - m0.y) < 5 && book.getState() === 'read') openZoom(currentIndex(e.clientX));
-  m0 = null;
-}, true);
+// on a computer: Ctrl + mouse wheel / trackpad pinch zooms the page
+W.addEventListener('wheel', e => { if (!e.ctrlKey) return; e.preventDefault(); zoomAt(zs * (e.deltaY < 0 ? 1.1 : 1 / 1.1), e.clientX, e.clientY); }, { passive: false });
+book.on('flip', resetZoom);
+$('prev').addEventListener('click', resetZoom); $('next').addEventListener('click', resetZoom);
+addEventListener('resize', resetZoom);
 document.onkeydown = e => {
-  if (Z.classList.contains('open')) { if (e.key === 'Escape') Z.classList.remove('open'); return; }
   if (e.key === 'Escape') T.classList.remove('open');
   if (e.key === 'ArrowRight') book.flipNext(); if (e.key === 'ArrowLeft') book.flipPrev();
 };
