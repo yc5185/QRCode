@@ -2,6 +2,219 @@
  "placeholder": false,
  "categories": [
   {
+   "name": "Predjela",
+   "items": [
+    {
+     "id": "pre0",
+     "name": "1. Gyoza svinjetina (5 kom)",
+     "description": "svinjetina i povrće sa žara",
+     "price": 6.0
+    },
+    {
+     "id": "pre1",
+     "name": "2. Gyoza piletina (5 kom)",
+     "description": "piletina, kupus, luk, đumbir, češnjak",
+     "price": 6.0
+    },
+    {
+     "id": "pre2",
+     "name": "3. Pohana gyoza (5 kom)",
+     "description": "piletina, kupus, luk, đumbir, češnjak",
+     "price": 6.0
+    },
+    {
+     "id": "pre3",
+     "name": "4. Gyoza s povrćem (5 kom)",
+     "description": "miješano povrće u tijestu od špinata",
+     "price": 4.5
+    },
+    {
+     "id": "pre4",
+     "name": "5. Shao mai (5 kom)",
+     "description": "ravioli s kozicama i svinjetinom",
+     "price": 6.5
+    },
+    {
+     "id": "pre5",
+     "name": "6. Har gao shrimp (5 kom)",
+     "description": "ravioli s kozicama i svinjetinom",
+     "price": 7.0
+    },
+    {
+     "id": "pre6",
+     "name": "7. Dim sum (3 kom)",
+     "description": "svinjetina i povrće",
+     "price": 5.5
+    },
+    {
+     "id": "pre7",
+     "name": "8. Xiao long bao (4 kom)",
+     "description": "svinjetina i povrće",
+     "price": 5.5
+    },
+    {
+     "id": "pre8",
+     "name": "9. Takoyaki (5 kom)",
+     "description": "pečena kuglica od lignje",
+     "price": 6.0
+    },
+    {
+     "id": "pre9",
+     "name": "10. Karaage",
+     "description": "panirana pržena piletina",
+     "price": 7.0
+    },
+    {
+     "id": "pre10",
+     "name": "11. Pileći štapići",
+     "description": "piletina u panko mrvicama",
+     "price": 7.0
+    },
+    {
+     "id": "pre11",
+     "name": "12. Pileći ražnjići",
+     "description": "piletina, jaja, celer, sezam",
+     "price": 6.0
+    },
+    {
+     "id": "pre12",
+     "name": "13. Pileća krilca",
+     "description": "pileća krilca, brašno, sol, češnjak, paprika i biljno ulje",
+     "price": 5.5
+    },
+    {
+     "id": "pre13",
+     "name": "14. Pohana piletina s medom",
+     "description": "pohana piletina, med, sezam",
+     "price": 7.5
+    },
+    {
+     "id": "pre14",
+     "name": "15. Ebi tempura (3 kom)",
+     "description": "kozica u panko mrvicama",
+     "price": 7.5
+    },
+    {
+     "id": "pre15",
+     "name": "16. Pohani rakovi (4 kom)",
+     "description": "rak u panko mrvicama",
+     "price": 5.0
+    },
+    {
+     "id": "pre16",
+     "name": "17. Pohani kruh (3 kom)",
+     "description": "kruh, jaja, mlijeko, sol, ulje",
+     "price": 3.0
+    },
+    {
+     "id": "pre17",
+     "name": "18. Čips od jastoga",
+     "description": "tapioka škrob, kozice, šećer, sol, biljno ulje",
+     "price": 3.3
+    },
+    {
+     "id": "pre18",
+     "name": "19. Spring rolls (3 kom)",
+     "description": "mrkva, kupus, luk, shiitake gljive",
+     "price": 5.0
+    },
+    {
+     "id": "pre19",
+     "name": "20. Pohani luk (6 kom)",
+     "description": "luk, brašno, sol, papar, ulje",
+     "price": 4.0
+    }
+   ]
+  },
+  {
+   "name": "Salata",
+   "items": [
+    {
+     "id": "sal0",
+     "name": "21. Edamame",
+     "description": "sojine mahune",
+     "price": 4.0
+    },
+    {
+     "id": "sal1",
+     "name": "22. Goma wakame",
+     "description": "salata od morskih algi, sezam",
+     "price": 4.5
+    },
+    {
+     "id": "sal2",
+     "name": "23. Salata hobotnica",
+     "description": "hobotnica, rikula, limun, paprika, maslina",
+     "price": 7.5
+    },
+    {
+     "id": "sal3",
+     "name": "24. Salata kozice",
+     "description": "kozice, rikula, limun, paprika, maslina",
+     "price": 7.0
+    },
+    {
+     "id": "sal4",
+     "name": "25. Salata od lososa",
+     "description": "losos, salata, kukuruz, limun, rajčice, goma wakame, krastavci, nori alge, rakovica, sezam, mrkva, tabiko, maslinovo ulje, avokado, soja",
+     "price": 8.5
+    },
+    {
+     "id": "sal5",
+     "name": "26. Salata od tune",
+     "description": "tuna, salata, kukuruz, limun, rajčice, goma wakame, krastavci, nori alge, rakovica, sezam, mrkva, tabiko, maslinovo ulje, avokado, soja",
+     "price": 8.5
+    },
+    {
+     "id": "sal6",
+     "name": "27. Salata od rakova",
+     "description": "rakovi, salata, kukuruz, limun, rajčice, goma wakame, krastavci, nori alge, rakovica, sezam, mrkva, tabiko, maslinovo ulje, avokado, soja",
+     "price": 7.5
+    }
+   ]
+  },
+  {
+   "name": "Taco",
+   "items": [
+    {
+     "id": "tac0",
+     "name": "28. Sushi taco losos",
+     "description": "losos, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, badem, tapiko, umak od unagi, kečap, avokado i japanese mayo",
+     "price": 7.5
+    },
+    {
+     "id": "tac1",
+     "name": "29. Sushi taco unagi",
+     "description": "unagi, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, pahuljice od tune, umak od unagi, kečap, avokado i japanese mayo",
+     "price": 7.5
+    },
+    {
+     "id": "tac2",
+     "name": "30. Sushi taco rakovi",
+     "description": "rakovi, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, badem, goma wakame, umak od unagi, kečap, avokado i japanese mayo",
+     "price": 7.0
+    },
+    {
+     "id": "tac3",
+     "name": "31. Sushi taco tuna",
+     "description": "kuhana tuna i kukuruz, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, umak od unagi, kečap, avokado i japanese mayo",
+     "price": 7.0
+    },
+    {
+     "id": "tac4",
+     "name": "32. Sushi ebi tempura taco",
+     "description": "ebi tempura, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, umak od unagi, tartar, kečap, thousand island umak, avokado i japanese mayo",
+     "price": 7.0
+    },
+    {
+     "id": "tac5",
+     "name": "33. Sushi taco piletina",
+     "description": "piletina tempura, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, tapiko, umak od unagi, kečap, thousand island umak, tartar i japanese mayo",
+     "price": 6.5
+    }
+   ]
+  },
+  {
    "name": "Poke bowl",
    "items": [
     {
