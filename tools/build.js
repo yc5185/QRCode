@@ -5,8 +5,8 @@ const m = JSON.parse(fs.readFileSync(menuPath, 'utf8'));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const eur = n => new Intl.NumberFormat('hr-HR', { style: 'currency', currency: 'EUR' }).format(n);
 const html = `<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tao of Chef – Menu</title>
+<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tao of Chef – Jelovnik</title>
 <style>
 :root{--red:#b3261e;--ink:#1d1b1a;--muted:#6b6560;--bg:#faf7f2;--line:#e8e2d9}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
@@ -19,16 +19,17 @@ h2{color:var(--red);margin:26px 0 6px;font-size:1.15rem;scroll-margin-top:60px}
 .item{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
 .name{font-weight:600}.desc{color:var(--muted);font-size:.85rem;margin-top:2px}.price{font-weight:600;white-space:nowrap}
 .tags span{font-size:.7rem;background:#f2ece3;border-radius:4px;padding:1px 6px;margin-right:4px}
+.note{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:4px}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
 </style></head><body>
-<header><h1>Tao of Chef</h1><p>Menu</p></header>
+<header><h1>Tao of Chef</h1><p>Jelovnik</p></header>
 <nav>${m.categories.map((c,i)=>`<a href="#c${i}">${esc(c.name)}</a>`).join('')}</nav>
 <main>
 ${m.placeholder ? '<div class="banner">Sample menu: the real dishes and prices are coming soon.</div>' : ''}
-${m.categories.map((c,i)=>`<h2 id="c${i}">${esc(c.name)}</h2>
+${m.categories.map((c,i)=>`<h2 id="c${i}">${esc(c.name)}</h2>${c.note?`<div class="note">${esc(c.note)}</div>`:""}
 ${c.items.filter(it=>it.available!==false).map(it=>`<div class="item"><div><div class="name">${esc(it.name)}</div>${it.description?`<div class="desc">${esc(it.description)}</div>`:''}${(it.tags||[]).length?`<div class="tags">${it.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:''}</div><div class="price">${eur(it.price)}</div></div>`).join('\n')}`).join('\n')}
 </main>
-<footer>Please tell your waiter when you're ready to order.</footer>
+<footer>Za narudžbu pozovite konobara. Hvala!</footer>
 </body></html>`;
 fs.writeFileSync(out, html);
 console.log('wrote', out);
