@@ -9,3 +9,5 @@ The page guests see when they scan the QR code: https://yc5185.github.io/QRCode/
 - `menu-qr.png`, `qr-card.html` – the QR code and a printable table card.
 
 When you change anything, update the `build` number in `index.html` (and the `?v=` on image links) so phones that already opened the menu reload the new version.
+
+Note: vendor/page-flip.browser.js is patched (flipPrev used x:10 instead of the book's left edge, which broke going back when the book is centred).
