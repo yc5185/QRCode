@@ -1,0 +1,45 @@
+{
+  "placeholder": true,
+  "categories": [
+    {
+      "name": "Starters",
+      "items": [
+        { "id": "s1", "name": "Spring Rolls (4 pcs)", "description": "Crispy vegetable rolls, sweet chili dip", "price": 6.5, "tags": ["vegetarian"] },
+        { "id": "s2", "name": "Pork & Chive Dumplings (6 pcs)", "description": "Pan-fried, black vinegar dip", "price": 8.0 },
+        { "id": "s3", "name": "Hot & Sour Soup", "description": "Tofu, mushroom, bamboo shoots", "price": 5.5, "tags": ["spicy"] }
+      ]
+    },
+    {
+      "name": "Mains",
+      "items": [
+        { "id": "m1", "name": "Kung Pao Chicken", "description": "Peanuts, dried chili, steamed rice", "price": 14.0, "tags": ["spicy"] },
+        { "id": "m2", "name": "Beef with Broccoli", "description": "Oyster sauce, steamed rice", "price": 15.5 },
+        { "id": "m3", "name": "Mapo Tofu", "description": "Sichuan pepper, chili bean sauce, rice", "price": 12.0, "tags": ["spicy", "vegetarian option"] },
+        { "id": "m4", "name": "Chef's Fried Rice", "description": "Egg, shrimp, spring onion", "price": 11.0 }
+      ]
+    },
+    {
+      "name": "Noodles",
+      "items": [
+        { "id": "n1", "name": "Dan Dan Noodles", "description": "Minced pork, chili oil, sesame", "price": 12.5, "tags": ["spicy"] },
+        { "id": "n2", "name": "Vegetable Chow Mein", "description": "Wok-fried egg noodles", "price": 10.5, "tags": ["vegetarian"] }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "items": [
+        { "id": "d1", "name": "Jasmine Tea (pot)", "description": "", "price": 3.5 },
+        { "id": "d2", "name": "Soft Drink", "description": "Coca-Cola, Sprite, Fanta", "price": 3.0 },
+        { "id": "d3", "name": "Tsingtao Beer", "description": "0.33 l", "price": 4.5 },
+        { "id": "d4", "name": "Still / Sparkling Water", "description": "0.75 l", "price": 3.5 }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        { "id": "x1", "name": "Sesame Balls", "description": "Red bean filling", "price": 5.0, "tags": ["vegetarian"] },
+        { "id": "x2", "name": "Mango Pudding", "description": "", "price": 5.5, "tags": ["vegetarian"] }
+      ]
+    }
+  ]
+}
