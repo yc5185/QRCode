@@ -3,22 +3,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tao of Chef – Jelovnik</title>
 <style>
-body{margin:0;background:#111}
-main{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:8px;padding:8px 0}
-img{width:100%;height:auto;display:block}
+html,body{margin:0;height:100%;background:#111;overflow:hidden;font-family:system-ui,sans-serif}
+#track{display:flex;height:100%;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center;padding:8px 0 40px;box-sizing:border-box}
+.slide img{max-width:100%;max-height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none}
+#count{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);color:#fff;background:rgba(0,0,0,.6);padding:4px 12px;border-radius:999px;font-size:14px}
+.nav{position:fixed;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:24px;cursor:pointer}
+#prev{left:8px}#next{right:8px}
+.nav:disabled{opacity:0;pointer-events:none}
 </style></head><body>
-<main>
-<img src="pages/page-01.jpg" alt="Jelovnik, stranica 1" loading="eager">
-<img src="pages/page-02.jpg" alt="Jelovnik, stranica 2" loading="eager">
-<img src="pages/page-03.jpg" alt="Jelovnik, stranica 3" loading="lazy">
-<img src="pages/page-04.jpg" alt="Jelovnik, stranica 4" loading="lazy">
-<img src="pages/page-05.jpg" alt="Jelovnik, stranica 5" loading="lazy">
-<img src="pages/page-06.jpg" alt="Jelovnik, stranica 6" loading="lazy">
-<img src="pages/page-07.jpg" alt="Jelovnik, stranica 7" loading="lazy">
-<img src="pages/page-08.jpg" alt="Jelovnik, stranica 8" loading="lazy">
-<img src="pages/page-09.jpg" alt="Jelovnik, stranica 9" loading="lazy">
-<img src="pages/page-10.jpg" alt="Jelovnik, stranica 10" loading="lazy">
-<img src="pages/page-11.jpg" alt="Jelovnik, stranica 11" loading="lazy">
-<img src="pages/page-12.jpg" alt="Jelovnik, stranica 12" loading="lazy">
-</main>
+<div id="track">
+<div class="slide"><img src="pages/page-01.jpg" alt="Jelovnik, stranica 1" loading="eager"></div>
+<div class="slide"><img src="pages/page-02.jpg" alt="Jelovnik, stranica 2" loading="eager"></div>
+<div class="slide"><img src="pages/page-03.jpg" alt="Jelovnik, stranica 3" loading="lazy"></div>
+<div class="slide"><img src="pages/page-04.jpg" alt="Jelovnik, stranica 4" loading="lazy"></div>
+<div class="slide"><img src="pages/page-05.jpg" alt="Jelovnik, stranica 5" loading="lazy"></div>
+<div class="slide"><img src="pages/page-06.jpg" alt="Jelovnik, stranica 6" loading="lazy"></div>
+<div class="slide"><img src="pages/page-07.jpg" alt="Jelovnik, stranica 7" loading="lazy"></div>
+<div class="slide"><img src="pages/page-08.jpg" alt="Jelovnik, stranica 8" loading="lazy"></div>
+<div class="slide"><img src="pages/page-09.jpg" alt="Jelovnik, stranica 9" loading="lazy"></div>
+<div class="slide"><img src="pages/page-10.jpg" alt="Jelovnik, stranica 10" loading="lazy"></div>
+<div class="slide"><img src="pages/page-11.jpg" alt="Jelovnik, stranica 11" loading="lazy"></div>
+<div class="slide"><img src="pages/page-12.jpg" alt="Jelovnik, stranica 12" loading="lazy"></div>
+</div>
+<button class="nav" id="prev" aria-label="Prethodna stranica">‹</button>
+<button class="nav" id="next" aria-label="Sljedeća stranica">›</button>
+<div id="count">1 / 12</div>
+<script>
+const t=document.getElementById('track'),n=t.children.length;
+const cur=()=>Math.round(t.scrollLeft/t.clientWidth);
+function upd(){const i=cur();document.getElementById('count').textContent=(i+1)+' / '+n;prev.disabled=i===0;next.disabled=i===n-1;}
+const go=d=>t.scrollTo({left:(cur()+d)*t.clientWidth,behavior:'smooth'});
+prev.onclick=()=>go(-1);next.onclick=()=>go(1);
+document.onkeydown=e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);};
+t.addEventListener('scroll',()=>requestAnimationFrame(upd));upd();
+</script>
 </body></html>
