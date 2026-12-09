@@ -1,167 +1,24 @@
 <!DOCTYPE html>
-<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="hr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tao of Chef – Jelovnik</title>
 <style>
-:root{--red:#b3261e;--ink:#1d1b1a;--muted:#6b6560;--bg:#faf7f2;--line:#e8e2d9}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
-header{background:var(--ink);color:#fff;text-align:center;padding:22px 16px}header h1{margin:0;font-size:1.6rem;letter-spacing:1px}header p{margin:4px 0 0;opacity:.7;font-size:.9rem}
-nav{position:sticky;top:0;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:10px 14px;border-bottom:1px solid var(--line)}
-nav a{white-space:nowrap;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:#fff;padding:6px 12px;border-radius:999px;font-size:.9rem}
-main{max-width:680px;margin:0 auto;padding:6px 16px 40px}
-.banner{background:#fff4d6;border:1px solid #f0d58a;padding:8px 12px;border-radius:8px;font-size:.85rem;margin-top:12px}
-h2{color:var(--red);margin:26px 0 6px;font-size:1.15rem;scroll-margin-top:60px}
-.item{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line)}
-.name{font-weight:600}.desc{color:var(--muted);font-size:.85rem;margin-top:2px}.price{font-weight:600;white-space:nowrap}
-.tags span{font-size:.7rem;background:#f2ece3;border-radius:4px;padding:1px 6px;margin-right:4px}
-.note{color:var(--muted);font-size:.85rem;font-style:italic;margin-bottom:4px}
-footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+body{margin:0;background:#111}
+main{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:8px;padding:8px 0}
+img{width:100%;height:auto;display:block}
 </style></head><body>
-<header><h1>Tao of Chef</h1><p>Jelovnik</p></header>
-<nav><a href="#c0">Predjela</a><a href="#c1">Salata</a><a href="#c2">Taco</a><a href="#c3">Poke bowl</a><a href="#c4">Sushi krafna</a><a href="#c5">Sushi burger</a><a href="#c6">Hand roll</a><a href="#c7">Panko hand roll</a><a href="#c8">Bao</a><a href="#c9">Palačinke i rou jia mo</a><a href="#c10">Ramen i udon</a><a href="#c11">Piletina i patka</a><a href="#c12">Tao chef sushi pizza</a><a href="#c13">Desert</a><a href="#c14">Umaci</a><a href="#c15">Sokovi</a><a href="#c16">Pivo</a><a href="#c17">Rakija</a><a href="#c18">Vino</a><a href="#c19">Kava</a></nav>
 <main>
-
-<h2 id="c0">Predjela</h2>
-<div class="item"><div><div class="name">1. Gyoza svinjetina (5 kom)</div><div class="desc">svinjetina i povrće sa žara</div></div><div class="price">6,00 €</div></div>
-<div class="item"><div><div class="name">2. Gyoza piletina (5 kom)</div><div class="desc">piletina, kupus, luk, đumbir, češnjak</div></div><div class="price">6,00 €</div></div>
-<div class="item"><div><div class="name">3. Pohana gyoza (5 kom)</div><div class="desc">piletina, kupus, luk, đumbir, češnjak</div></div><div class="price">6,00 €</div></div>
-<div class="item"><div><div class="name">4. Gyoza s povrćem (5 kom)</div><div class="desc">miješano povrće u tijestu od špinata</div></div><div class="price">4,50 €</div></div>
-<div class="item"><div><div class="name">5. Shao mai (5 kom)</div><div class="desc">ravioli s kozicama i svinjetinom</div></div><div class="price">6,50 €</div></div>
-<div class="item"><div><div class="name">6. Har gao shrimp (5 kom)</div><div class="desc">ravioli s kozicama i svinjetinom</div></div><div class="price">7,00 €</div></div>
-<div class="item"><div><div class="name">7. Dim sum (3 kom)</div><div class="desc">svinjetina i povrće</div></div><div class="price">5,50 €</div></div>
-<div class="item"><div><div class="name">8. Xiao long bao (4 kom)</div><div class="desc">svinjetina i povrće</div></div><div class="price">5,50 €</div></div>
-<div class="item"><div><div class="name">9. Takoyaki (5 kom)</div><div class="desc">pečena kuglica od lignje</div></div><div class="price">6,00 €</div></div>
-<div class="item"><div><div class="name">10. Karaage</div><div class="desc">panirana pržena piletina</div></div><div class="price">7,00 €</div></div>
-<div class="item"><div><div class="name">11. Pileći štapići</div><div class="desc">piletina u panko mrvicama</div></div><div class="price">7,00 €</div></div>
-<div class="item"><div><div class="name">12. Pileći ražnjići</div><div class="desc">piletina, jaja, celer, sezam</div></div><div class="price">6,00 €</div></div>
-<div class="item"><div><div class="name">13. Pileća krilca</div><div class="desc">pileća krilca, brašno, sol, češnjak, paprika i biljno ulje</div></div><div class="price">5,50 €</div></div>
-<div class="item"><div><div class="name">14. Pohana piletina s medom</div><div class="desc">pohana piletina, med, sezam</div></div><div class="price">7,50 €</div></div>
-<div class="item"><div><div class="name">15. Ebi tempura (3 kom)</div><div class="desc">kozica u panko mrvicama</div></div><div class="price">7,50 €</div></div>
-<div class="item"><div><div class="name">16. Pohani rakovi (4 kom)</div><div class="desc">rak u panko mrvicama</div></div><div class="price">5,00 €</div></div>
-<div class="item"><div><div class="name">17. Pohani kruh (3 kom)</div><div class="desc">kruh, jaja, mlijeko, sol, ulje</div></div><div class="price">3,00 €</div></div>
-<div class="item"><div><div class="name">18. Čips od jastoga</div><div class="desc">tapioka škrob, kozice, šećer, sol, biljno ulje</div></div><div class="price">3,30 €</div></div>
-<div class="item"><div><div class="name">19. Spring rolls (3 kom)</div><div class="desc">mrkva, kupus, luk, shiitake gljive</div></div><div class="price">5,00 €</div></div>
-<div class="item"><div><div class="name">20. Pohani luk (6 kom)</div><div class="desc">luk, brašno, sol, papar, ulje</div></div><div class="price">4,00 €</div></div>
-<h2 id="c1">Salata</h2>
-<div class="item"><div><div class="name">21. Edamame</div><div class="desc">sojine mahune</div></div><div class="price">4,00 €</div></div>
-<div class="item"><div><div class="name">22. Goma wakame</div><div class="desc">salata od morskih algi, sezam</div></div><div class="price">4,50 €</div></div>
-<div class="item"><div><div class="name">23. Salata hobotnica</div><div class="desc">hobotnica, rikula, limun, paprika, maslina</div></div><div class="price">7,50 €</div></div>
-<div class="item"><div><div class="name">24. Salata kozice</div><div class="desc">kozice, rikula, limun, paprika, maslina</div></div><div class="price">7,00 €</div></div>
-<div class="item"><div><div class="name">25. Salata od lososa</div><div class="desc">losos, salata, kukuruz, limun, rajčice, goma wakame, krastavci, nori alge, rakovica, sezam, mrkva, tabiko, maslinovo ulje, avokado, soja</div></div><div class="price">8,50 €</div></div>
-<div class="item"><div><div class="name">26. Salata od tune</div><div class="desc">tuna, salata, kukuruz, limun, rajčice, goma wakame, krastavci, nori alge, rakovica, sezam, mrkva, tabiko, maslinovo ulje, avokado, soja</div></div><div class="price">8,50 €</div></div>
-<div class="item"><div><div class="name">27. Salata od rakova</div><div class="desc">rakovi, salata, kukuruz, limun, rajčice, goma wakame, krastavci, nori alge, rakovica, sezam, mrkva, tabiko, maslinovo ulje, avokado, soja</div></div><div class="price">7,50 €</div></div>
-<h2 id="c2">Taco</h2>
-<div class="item"><div><div class="name">28. Sushi taco losos</div><div class="desc">losos, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, badem, tapiko, umak od unagi, kečap, avokado i japanese mayo</div></div><div class="price">7,50 €</div></div>
-<div class="item"><div><div class="name">29. Sushi taco unagi</div><div class="desc">unagi, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, pahuljice od tune, umak od unagi, kečap, avokado i japanese mayo</div></div><div class="price">7,50 €</div></div>
-<div class="item"><div><div class="name">30. Sushi taco rakovi</div><div class="desc">rakovi, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, badem, goma wakame, umak od unagi, kečap, avokado i japanese mayo</div></div><div class="price">7,00 €</div></div>
-<div class="item"><div><div class="name">31. Sushi taco tuna</div><div class="desc">kuhana tuna i kukuruz, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, umak od unagi, kečap, avokado i japanese mayo</div></div><div class="price">7,00 €</div></div>
-<div class="item"><div><div class="name">32. Sushi ebi tempura taco</div><div class="desc">ebi tempura, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, umak od unagi, tartar, kečap, thousand island umak, avokado i japanese mayo</div></div><div class="price">7,00 €</div></div>
-<div class="item"><div><div class="name">33. Sushi taco piletina</div><div class="desc">piletina tempura, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, tapiko, umak od unagi, kečap, thousand island umak, tartar i japanese mayo</div></div><div class="price">6,50 €</div></div>
-<h2 id="c3">Poke bowl</h2>
-<div class="item"><div><div class="name">34. Losos poke</div><div class="desc">sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, đumbir, sezam, kataifi, prženi luk, badem, pistacija, umak od unagi, majoneza, kečap, avokado, mango umak</div></div><div class="price">14,50 €</div></div>
-<div class="item"><div><div class="name">35. Unagi poke</div><div class="desc">unagi, sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, sezam, kataifi, prženi luk, badem, pistacija, umak od unagi, majoneza, kečap, avokado, mango umak</div></div><div class="price">14,50 €</div></div>
-<div class="item"><div><div class="name">36. Ebi tempura poke</div><div class="desc">ebi tempura, sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, sezam, kataifi, prženi luk, badem, umak od unagi, tartar, majoneza, kečap, mango umak, thousand island umak</div></div><div class="price">14,50 €</div></div>
-<div class="item"><div><div class="name">37. Piletina poke</div><div class="desc">pohana piletina, sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, sezam, kataifi, prženi luk, badem, umak od unagi, tartar, majoneza, kečap, mango umak, thousand island umak</div></div><div class="price">13,50 €</div></div>
-<div class="item"><div><div class="name">38. Tuna poke</div><div class="desc">kuhana tuna i kukuruz, sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, sezam, kataifi, prženi luk, badem, tapiok, umak od unagi, majoneza, tartar, kečap, mango umak</div></div><div class="price">14,00 €</div></div>
-<h2 id="c4">Sushi krafna</h2>
-<div class="item"><div><div class="name">39. Sushi krafna losos</div><div class="desc">losos, sushi riža, avokado, goma wakame, nori alge, sezam, badem, pistacija, tabiko, umak od japanese mayo, unagi, kečap, markuja</div></div><div class="price">12,00 €</div></div>
-<div class="item"><div><div class="name">40. Sushi krafna unagi</div><div class="desc">unagi, sushi riža, avokado, goma wakame, nori alge, sezam, badem, pistacija, umak od manga, japanese mayo, unagi, kečap</div></div><div class="price">12,00 €</div></div>
-<div class="item"><div><div class="name">41. Sushi krafna ebi tempura</div><div class="desc">ebi tempura, sushi riža, krastavci, goma wakame, nori alge, sezam, badem, pistacija, umak od manga, tartar, japanese mayo, unagi, kečap</div></div><div class="price">12,50 €</div></div>
-<div class="item"><div><div class="name">42. Sushi krafna piletina</div><div class="desc">pohana piletina, sushi riža, goma wakame, nori alge, sezam, badem, pistacija, umak od breskve, tartar, japanese mayo, unagi, kečap</div></div><div class="price">10,50 €</div></div>
-<div class="item"><div><div class="name">43. Sushi krafna rakovi</div><div class="desc">rakovi i losos, sushi riža, goma wakame, nori alge, sezam, badem, pistacija, umak od jagode, tartar, japanese mayo, unagi, kečap</div></div><div class="price">11,50 €</div></div>
-<h2 id="c5">Sushi burger</h2>
-<div class="item"><div><div class="name">44. Sushi burger losos</div><div class="desc">losos, sushi riža, krem sir, avokado, krastavci, sezam, badem, umak od unagi i japanese mayo</div></div><div class="price">10,50 €</div></div>
-<div class="item"><div><div class="name">45. Sushi burger tuna</div><div class="desc">kuhana tuna, sushi riža, krem sir, avokado, krastavci, sezam, badem, umak od unagi i japanese mayo</div></div><div class="price">10,50 €</div></div>
-<div class="item"><div><div class="name">46. Sushi burger ebi tempura</div><div class="desc">ebi tempura, sushi riža, krem sir, avokado, krastavci, sezam, badem, umak od unagi i japanese mayo</div></div><div class="price">10,00 €</div></div>
-<div class="item"><div><div class="name">47. Sushi burger piletina</div><div class="desc">piletina, sushi riža, krem sir, avokado, krastavci, sezam, badem, umak od unagi i japanese mayo</div></div><div class="price">9,00 €</div></div>
-<h2 id="c6">Hand roll</h2><div class="note">Sa sushipop kutijom 1,50 € dodatno</div>
-<div class="item"><div><div class="name">48. Hand roll losos</div><div class="desc">losos, sushi riža, krem sir, mrkva, krastavci, sezam, umak od japanese mayo i unagija</div></div><div class="price">9,50 €</div></div>
-<div class="item"><div><div class="name">49. Hand roll ebi tempura</div><div class="desc">kozice, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija</div></div><div class="price">9,00 €</div></div>
-<div class="item"><div><div class="name">50. Hand roll piletina</div><div class="desc">piletina, sushi riža, krem sir, mrkva, krastavci, sezam, umak od japanese mayo, unagija, huancaina</div></div><div class="price">9,00 €</div></div>
-<div class="item"><div><div class="name">51. Hand roll tuna</div><div class="desc">kuhana tuna i kukuruz, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija</div></div><div class="price">9,50 €</div></div>
-<div class="item"><div><div class="name">52. Hand roll rakovi</div><div class="desc">rakovi i losos, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija</div></div><div class="price">9,50 €</div></div>
-<div class="item"><div><div class="name">53. Hand roll unagi</div><div class="desc">unagi, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija</div></div><div class="price">9,50 €</div></div>
-<h2 id="c7">Panko hand roll</h2><div class="note">Sa sushipop kutijom 1,50 € dodatno</div>
-<div class="item"><div><div class="name">54. Hand roll losos</div><div class="desc">pohani losos, sushi riža, krem sir, mrkva, krastavci, sezam, umak od japanese mayo i unagija</div></div><div class="price">9,00 €</div></div>
-<div class="item"><div><div class="name">55. Hand roll ebi tempura</div><div class="desc">pohane kozice, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija</div></div><div class="price">8,50 €</div></div>
-<div class="item"><div><div class="name">56. Hand roll piletina</div><div class="desc">pohana piletina, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo, unagija, huancaina</div></div><div class="price">8,50 €</div></div>
-<div class="item"><div><div class="name">57. Hand roll tuna</div><div class="desc">pohana kuhana tuna i kukuruz, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija</div></div><div class="price">9,00 €</div></div>
-<div class="item"><div><div class="name">58. Hand roll rakovi</div><div class="desc">pohani rakovi i losos, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija</div></div><div class="price">9,00 €</div></div>
-<div class="item"><div><div class="name">59. Hand roll unagi</div><div class="desc">pohani unagi, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija</div></div><div class="price">9,00 €</div></div>
-<h2 id="c8">Bao</h2>
-<div class="item"><div><div class="name">60. Bao buns piletina (2 kom)</div><div class="desc">piletina, salata, mrkva, krastavci, goma wakame, badem, umak od teriyaki, majoneza, kečap</div></div><div class="price">7,50 €</div></div>
-<div class="item"><div><div class="name">61. Bao buns patka (2 kom)</div><div class="desc">patka, salata, mrkva, krastavac, goma wakame, badem, umak od teriyaki, majoneza, kečap</div></div><div class="price">8,00 €</div></div>
-<div class="item"><div><div class="name">62. Bao buns kozice (2 kom)</div><div class="desc">kozice, salata, mrkva, krastavci, goma wakame, badem, umak od teriyaki, majoneza, kečap</div></div><div class="price">8,00 €</div></div>
-<h2 id="c9">Palačinke i rou jia mo</h2>
-<div class="item"><div><div class="name">63. Pržena palačinka s kozicama</div><div class="desc">kozice, jaja, krastavci, mladi luk, sezam, umak od teriyakija i unagi</div></div><div class="price">7,50 €</div></div>
-<div class="item"><div><div class="name">64. Pržena palačinka s piletinom</div><div class="desc">piletina, jaja, mladi luk, krastavci, sezam, umak od teriyakija i unagi</div></div><div class="price">7,00 €</div></div>
-<div class="item"><div><div class="name">65. Pržena palačinka s patkom</div><div class="desc">patka, jaja, mladi luk, krastavci, sezam, umak od teriyakija i unagi</div></div><div class="price">7,50 €</div></div>
-<div class="item"><div><div class="name">66. Rou jia mo od piletine</div><div class="desc">piletina, krastavci, umak od teriyakija i unagi</div></div><div class="price">7,00 €</div></div>
-<div class="item"><div><div class="name">67. Rou jia mo od patke</div><div class="desc">patka, krastavci, umak od teriyakija i unagi</div></div><div class="price">7,50 €</div></div>
-<div class="item"><div><div class="name">68. Rou jia mo od svinjetine</div><div class="desc">svinjetina, krastavci, umak od teriyakija i unagi</div></div><div class="price">6,50 €</div></div>
-<h2 id="c10">Ramen i udon</h2>
-<div class="item"><div><div class="name">69. Hot ramen</div><div class="desc">piletina, jaja, salata, rajčice, alge, edamame, sir</div></div><div class="price">13,50 €</div></div>
-<div class="item"><div><div class="name">70. Butak ramen blagi ili ljuti</div><div class="desc">piletina, jaja, salata, rajčice, alge, edamame, sir</div></div><div class="price">12,50 €</div></div>
-<div class="item"><div><div class="name">71. Udon rezanci</div><div class="desc">pohana piletina, jaja, salata, krastavci, rajčice</div></div><div class="price">12,50 €</div></div>
-<h2 id="c11">Piletina i patka</h2>
-<div class="item"><div><div class="name">72. Hrskava piletina i riža</div><div class="desc">piletina, riža, vrhnje, mrkva, krastavci, sezam, rajčice, brokula, edamame, salata</div></div><div class="price">10,00 €</div></div>
-<div class="item"><div><div class="name">73. Hrskava patka i riža</div><div class="desc">patka, riža, mrkva, vrhnje, krastavci, sezam, rajčice, brokula, edamame, salata</div></div><div class="price">12,50 €</div></div>
-<div class="item"><div><div class="name">74. Patka s palačinkom</div><div class="desc">patka, sushi riža, sezam, krastavci, mladi luk, hoisin umak</div></div><div class="price">20,00 €</div></div>
-<h2 id="c12">Tao chef sushi pizza</h2><div class="note">Rezervacija jedan dan unaprijed</div>
-<div class="item"><div><div class="name">8888. Tao chef sushi pizza</div><div class="desc">tuna, losos, piletina, ebi tempura, sushi riža, nori alge, crvena rotkvica, avokado, pistacije, krema sir, kukuruz, goma wakame, rajčica, krastavac, masline, sezame, pahuljice od palamide, umak od tisuću otoka, avokado, japanski mayo, burger umak, unagi, tartar</div></div><div class="price">29,00 €</div></div>
-<h2 id="c13">Desert</h2>
-<div class="item"><div><div class="name">75. Mochi (4 kom)</div></div><div class="price">6,50 €</div></div>
-<div class="item"><div><div class="name">76. Pohani sladoled vanilija ili čokolada</div></div><div class="price">4,00 €</div></div>
-<div class="item"><div><div class="name">77. Bao krema od jaja (3 kom)</div></div><div class="price">3,00 €</div></div>
-<div class="item"><div><div class="name">78. Bao krema od crvenog graha (2 kom)</div></div><div class="price">3,00 €</div></div>
-<div class="item"><div><div class="name">79. Peciva od bundeve (4 kom)</div></div><div class="price">5,00 €</div></div>
-<div class="item"><div><div class="name">80. Sezam loptica (4 kom)</div></div><div class="price">5,00 €</div></div>
-<div class="item"><div><div class="name">81. Melona mango sladoled</div></div><div class="price">3,00 €</div></div>
-<h2 id="c14">Umaci</h2>
-<div class="item"><div><div class="name">Majoneza</div></div><div class="price">1,00 €</div></div>
-<div class="item"><div><div class="name">Kečap</div></div><div class="price">1,00 €</div></div>
-<div class="item"><div><div class="name">Thousand island preljev</div></div><div class="price">1,00 €</div></div>
-<div class="item"><div><div class="name">Slatko-ljuti</div></div><div class="price">1,00 €</div></div>
-<div class="item"><div><div class="name">Cezar preljev</div></div><div class="price">1,00 €</div></div>
-<h2 id="c15">Sokovi</h2>
-<div class="item"><div><div class="name">Coca-Cola 0,25 l</div></div><div class="price">3,20 €</div></div>
-<div class="item"><div><div class="name">Coca-Cola Zero 0,25 l</div></div><div class="price">3,20 €</div></div>
-<div class="item"><div><div class="name">Fanta 0,25 l</div></div><div class="price">3,20 €</div></div>
-<div class="item"><div><div class="name">Bitter lemon 0,25 l</div></div><div class="price">3,20 €</div></div>
-<div class="item"><div><div class="name">Tangerina 0,25 l</div></div><div class="price">3,20 €</div></div>
-<div class="item"><div><div class="name">Sprite 0,25 l</div></div><div class="price">3,20 €</div></div>
-<div class="item"><div><div class="name">Fuze Tea ledeni čaj 0,25 l</div></div><div class="price">3,20 €</div></div>
-<div class="item"><div><div class="name">Cappy juice 0,2 l</div></div><div class="price">3,20 €</div></div>
-<div class="item"><div><div class="name">Hidra 0,5 l</div></div><div class="price">3,50 €</div></div>
-<div class="item"><div><div class="name">Romerquelle obična 0,33 l</div></div><div class="price">2,50 €</div></div>
-<div class="item"><div><div class="name">Romerquelle gazirana 0,33 l</div></div><div class="price">2,50 €</div></div>
-<div class="item"><div><div class="name">Romerquelle limunska trava 0,33 l</div></div><div class="price">2,50 €</div></div>
-<div class="item"><div><div class="name">Kineski sok 0,31–0,5 l</div></div><div class="price">3,50 €</div></div>
-<div class="item"><div><div class="name">Kineski sok 0,9 l</div></div><div class="price">6,50 €</div></div>
-<h2 id="c16">Pivo</h2>
-<div class="item"><div><div class="name">Točeni Heineken 0,25 l</div></div><div class="price">3,00 €</div></div>
-<div class="item"><div><div class="name">Točeni Heineken 0,5 l</div></div><div class="price">4,50 €</div></div>
-<div class="item"><div><div class="name">Karlovačko 0,5 l</div></div><div class="price">3,20 €</div></div>
-<div class="item"><div><div class="name">Tsingtao 0,33 l</div></div><div class="price">3,00 €</div></div>
-<div class="item"><div><div class="name">Tsingtao 0,64 l</div></div><div class="price">4,50 €</div></div>
-<div class="item"><div><div class="name">Zhujiang 0,6 l</div></div><div class="price">4,50 €</div></div>
-<div class="item"><div><div class="name">Asahi 0,5 l</div></div><div class="price">5,00 €</div></div>
-<div class="item"><div><div class="name">Kirin Ichiban 0,5 l</div></div><div class="price">5,00 €</div></div>
-<div class="item"><div><div class="name">Sapporo 0,65 l</div></div><div class="price">6,50 €</div></div>
-<h2 id="c17">Rakija</h2>
-<div class="item"><div><div class="name">Sake 175 ml</div></div><div class="price">4,00 €</div></div>
-<div class="item"><div><div class="name">Takara plum 175 ml</div></div><div class="price">5,50 €</div></div>
-<div class="item"><div><div class="name">Jinko 350 ml</div></div><div class="price">12,50 €</div></div>
-<div class="item"><div><div class="name">Green plum wine 750 ml</div></div><div class="price">22,00 €</div></div>
-<div class="item"><div><div class="name">Peach wine 750 ml</div></div><div class="price">22,00 €</div></div>
-<h2 id="c18">Vino</h2>
-<div class="item"><div><div class="name">Bijelo: Malavayija Tomaz Avangarde 0,75 l</div></div><div class="price">29,00 €</div></div>
-<div class="item"><div><div class="name">Bijelo: Josić Graševina 0,75 l</div></div><div class="price">29,00 €</div></div>
-<div class="item"><div><div class="name">Crno: Josić Cuvée 0,75 l</div></div><div class="price">35,00 €</div></div>
-<div class="item"><div><div class="name">Crno: Korlat 0,75 l</div></div><div class="price">35,00 €</div></div>
-<h2 id="c19">Kava</h2>
-<div class="item"><div><div class="name">Espresso</div></div><div class="price">1,80 €</div></div>
-<div class="item"><div><div class="name">Kava s mlijekom</div></div><div class="price">2,00 €</div></div>
-<div class="item"><div><div class="name">Cappuccino</div></div><div class="price">2,00 €</div></div>
+<img src="pages/page-01.jpg" alt="Jelovnik, stranica 1" loading="eager">
+<img src="pages/page-02.jpg" alt="Jelovnik, stranica 2" loading="eager">
+<img src="pages/page-03.jpg" alt="Jelovnik, stranica 3" loading="lazy">
+<img src="pages/page-04.jpg" alt="Jelovnik, stranica 4" loading="lazy">
+<img src="pages/page-05.jpg" alt="Jelovnik, stranica 5" loading="lazy">
+<img src="pages/page-06.jpg" alt="Jelovnik, stranica 6" loading="lazy">
+<img src="pages/page-07.jpg" alt="Jelovnik, stranica 7" loading="lazy">
+<img src="pages/page-08.jpg" alt="Jelovnik, stranica 8" loading="lazy">
+<img src="pages/page-09.jpg" alt="Jelovnik, stranica 9" loading="lazy">
+<img src="pages/page-10.jpg" alt="Jelovnik, stranica 10" loading="lazy">
+<img src="pages/page-11.jpg" alt="Jelovnik, stranica 11" loading="lazy">
+<img src="pages/page-12.jpg" alt="Jelovnik, stranica 12" loading="lazy">
 </main>
-<footer>Za narudžbu pozovite konobara. Hvala!</footer>
 </body></html>

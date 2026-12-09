@@ -2,6 +2,6 @@
 
 The page guests see when they scan the QR code: https://yc5185.github.io/QRCode/
 
-- `index.html` – the menu page (generated, don't edit by hand)
-- `menu.json` – the menu (from the printed menu photos). Edit dishes and prices here, then run `node tools/build.js menu.json index.html`.
+- `index.html` – shows the menu pages as images, in order
+- `pages/page-01.jpg` … `page-12.jpg` – the menu pages (cropped from photos). To change a page, replace its image; to add one, add the image and a line in `index.html`.
 - `menu-qr.png`, `qr-card.html` – the QR code and a printable table card.
