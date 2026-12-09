@@ -5,121 +5,121 @@
    "name": "Predjela",
    "items": [
     {
-     "id": "pre0",
+     "id": "c0-0",
      "name": "1. Gyoza svinjetina (5 kom)",
      "description": "svinjetina i povrće sa žara",
      "price": 6.0
     },
     {
-     "id": "pre1",
+     "id": "c0-1",
      "name": "2. Gyoza piletina (5 kom)",
      "description": "piletina, kupus, luk, đumbir, češnjak",
      "price": 6.0
     },
     {
-     "id": "pre2",
+     "id": "c0-2",
      "name": "3. Pohana gyoza (5 kom)",
      "description": "piletina, kupus, luk, đumbir, češnjak",
      "price": 6.0
     },
     {
-     "id": "pre3",
+     "id": "c0-3",
      "name": "4. Gyoza s povrćem (5 kom)",
      "description": "miješano povrće u tijestu od špinata",
      "price": 4.5
     },
     {
-     "id": "pre4",
+     "id": "c0-4",
      "name": "5. Shao mai (5 kom)",
      "description": "ravioli s kozicama i svinjetinom",
      "price": 6.5
     },
     {
-     "id": "pre5",
+     "id": "c0-5",
      "name": "6. Har gao shrimp (5 kom)",
      "description": "ravioli s kozicama i svinjetinom",
      "price": 7.0
     },
     {
-     "id": "pre6",
+     "id": "c0-6",
      "name": "7. Dim sum (3 kom)",
      "description": "svinjetina i povrće",
      "price": 5.5
     },
     {
-     "id": "pre7",
+     "id": "c0-7",
      "name": "8. Xiao long bao (4 kom)",
      "description": "svinjetina i povrće",
      "price": 5.5
     },
     {
-     "id": "pre8",
+     "id": "c0-8",
      "name": "9. Takoyaki (5 kom)",
      "description": "pečena kuglica od lignje",
      "price": 6.0
     },
     {
-     "id": "pre9",
+     "id": "c0-9",
      "name": "10. Karaage",
      "description": "panirana pržena piletina",
      "price": 7.0
     },
     {
-     "id": "pre10",
+     "id": "c0-10",
      "name": "11. Pileći štapići",
      "description": "piletina u panko mrvicama",
      "price": 7.0
     },
     {
-     "id": "pre11",
+     "id": "c0-11",
      "name": "12. Pileći ražnjići",
      "description": "piletina, jaja, celer, sezam",
      "price": 6.0
     },
     {
-     "id": "pre12",
+     "id": "c0-12",
      "name": "13. Pileća krilca",
      "description": "pileća krilca, brašno, sol, češnjak, paprika i biljno ulje",
      "price": 5.5
     },
     {
-     "id": "pre13",
+     "id": "c0-13",
      "name": "14. Pohana piletina s medom",
      "description": "pohana piletina, med, sezam",
      "price": 7.5
     },
     {
-     "id": "pre14",
+     "id": "c0-14",
      "name": "15. Ebi tempura (3 kom)",
      "description": "kozica u panko mrvicama",
      "price": 7.5
     },
     {
-     "id": "pre15",
+     "id": "c0-15",
      "name": "16. Pohani rakovi (4 kom)",
      "description": "rak u panko mrvicama",
      "price": 5.0
     },
     {
-     "id": "pre16",
+     "id": "c0-16",
      "name": "17. Pohani kruh (3 kom)",
      "description": "kruh, jaja, mlijeko, sol, ulje",
      "price": 3.0
     },
     {
-     "id": "pre17",
+     "id": "c0-17",
      "name": "18. Čips od jastoga",
      "description": "tapioka škrob, kozice, šećer, sol, biljno ulje",
      "price": 3.3
     },
     {
-     "id": "pre18",
+     "id": "c0-18",
      "name": "19. Spring rolls (3 kom)",
      "description": "mrkva, kupus, luk, shiitake gljive",
      "price": 5.0
     },
     {
-     "id": "pre19",
+     "id": "c0-19",
      "name": "20. Pohani luk (6 kom)",
      "description": "luk, brašno, sol, papar, ulje",
      "price": 4.0
@@ -130,43 +130,43 @@
    "name": "Salata",
    "items": [
     {
-     "id": "sal0",
+     "id": "c1-0",
      "name": "21. Edamame",
      "description": "sojine mahune",
      "price": 4.0
     },
     {
-     "id": "sal1",
+     "id": "c1-1",
      "name": "22. Goma wakame",
      "description": "salata od morskih algi, sezam",
      "price": 4.5
     },
     {
-     "id": "sal2",
+     "id": "c1-2",
      "name": "23. Salata hobotnica",
      "description": "hobotnica, rikula, limun, paprika, maslina",
      "price": 7.5
     },
     {
-     "id": "sal3",
+     "id": "c1-3",
      "name": "24. Salata kozice",
      "description": "kozice, rikula, limun, paprika, maslina",
      "price": 7.0
     },
     {
-     "id": "sal4",
+     "id": "c1-4",
      "name": "25. Salata od lososa",
      "description": "losos, salata, kukuruz, limun, rajčice, goma wakame, krastavci, nori alge, rakovica, sezam, mrkva, tabiko, maslinovo ulje, avokado, soja",
      "price": 8.5
     },
     {
-     "id": "sal5",
+     "id": "c1-5",
      "name": "26. Salata od tune",
      "description": "tuna, salata, kukuruz, limun, rajčice, goma wakame, krastavci, nori alge, rakovica, sezam, mrkva, tabiko, maslinovo ulje, avokado, soja",
      "price": 8.5
     },
     {
-     "id": "sal6",
+     "id": "c1-6",
      "name": "27. Salata od rakova",
      "description": "rakovi, salata, kukuruz, limun, rajčice, goma wakame, krastavci, nori alge, rakovica, sezam, mrkva, tabiko, maslinovo ulje, avokado, soja",
      "price": 7.5
@@ -177,37 +177,37 @@
    "name": "Taco",
    "items": [
     {
-     "id": "tac0",
+     "id": "c2-0",
      "name": "28. Sushi taco losos",
      "description": "losos, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, badem, tapiko, umak od unagi, kečap, avokado i japanese mayo",
      "price": 7.5
     },
     {
-     "id": "tac1",
+     "id": "c2-1",
      "name": "29. Sushi taco unagi",
      "description": "unagi, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, pahuljice od tune, umak od unagi, kečap, avokado i japanese mayo",
      "price": 7.5
     },
     {
-     "id": "tac2",
+     "id": "c2-2",
      "name": "30. Sushi taco rakovi",
      "description": "rakovi, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, badem, goma wakame, umak od unagi, kečap, avokado i japanese mayo",
      "price": 7.0
     },
     {
-     "id": "tac3",
+     "id": "c2-3",
      "name": "31. Sushi taco tuna",
      "description": "kuhana tuna i kukuruz, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, umak od unagi, kečap, avokado i japanese mayo",
      "price": 7.0
     },
     {
-     "id": "tac4",
+     "id": "c2-4",
      "name": "32. Sushi ebi tempura taco",
      "description": "ebi tempura, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, umak od unagi, tartar, kečap, thousand island umak, avokado i japanese mayo",
      "price": 7.0
     },
     {
-     "id": "tac5",
+     "id": "c2-5",
      "name": "33. Sushi taco piletina",
      "description": "piletina tempura, sushi riža, nori alge, krastavci, mrkva, avokado, sezam, tapiko, umak od unagi, kečap, thousand island umak, tartar i japanese mayo",
      "price": 6.5
@@ -218,31 +218,31 @@
    "name": "Poke bowl",
    "items": [
     {
-     "id": "pok0",
+     "id": "c3-0",
      "name": "34. Losos poke",
      "description": "sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, đumbir, sezam, kataifi, prženi luk, badem, pistacija, umak od unagi, majoneza, kečap, avokado, mango umak",
      "price": 14.5
     },
     {
-     "id": "pok1",
+     "id": "c3-1",
      "name": "35. Unagi poke",
      "description": "unagi, sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, sezam, kataifi, prženi luk, badem, pistacija, umak od unagi, majoneza, kečap, avokado, mango umak",
      "price": 14.5
     },
     {
-     "id": "pok2",
+     "id": "c3-2",
      "name": "36. Ebi tempura poke",
      "description": "ebi tempura, sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, sezam, kataifi, prženi luk, badem, umak od unagi, tartar, majoneza, kečap, mango umak, thousand island umak",
      "price": 14.5
     },
     {
-     "id": "pok3",
+     "id": "c3-3",
      "name": "37. Piletina poke",
      "description": "pohana piletina, sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, sezam, kataifi, prženi luk, badem, umak od unagi, tartar, majoneza, kečap, mango umak, thousand island umak",
      "price": 13.5
     },
     {
-     "id": "pok4",
+     "id": "c3-4",
      "name": "38. Tuna poke",
      "description": "kuhana tuna i kukuruz, sushi riža, edamame, goma wakame, krastavci, mrkva, avokado, sezam, kataifi, prženi luk, badem, tapiok, umak od unagi, majoneza, tartar, kečap, mango umak",
      "price": 14.0
@@ -253,31 +253,31 @@
    "name": "Sushi krafna",
    "items": [
     {
-     "id": "sus0",
+     "id": "c4-0",
      "name": "39. Sushi krafna losos",
      "description": "losos, sushi riža, avokado, goma wakame, nori alge, sezam, badem, pistacija, tabiko, umak od japanese mayo, unagi, kečap, markuja",
      "price": 12.0
     },
     {
-     "id": "sus1",
+     "id": "c4-1",
      "name": "40. Sushi krafna unagi",
      "description": "unagi, sushi riža, avokado, goma wakame, nori alge, sezam, badem, pistacija, umak od manga, japanese mayo, unagi, kečap",
      "price": 12.0
     },
     {
-     "id": "sus2",
+     "id": "c4-2",
      "name": "41. Sushi krafna ebi tempura",
      "description": "ebi tempura, sushi riža, krastavci, goma wakame, nori alge, sezam, badem, pistacija, umak od manga, tartar, japanese mayo, unagi, kečap",
      "price": 12.5
     },
     {
-     "id": "sus3",
+     "id": "c4-3",
      "name": "42. Sushi krafna piletina",
      "description": "pohana piletina, sushi riža, goma wakame, nori alge, sezam, badem, pistacija, umak od breskve, tartar, japanese mayo, unagi, kečap",
      "price": 10.5
     },
     {
-     "id": "sus4",
+     "id": "c4-4",
      "name": "43. Sushi krafna rakovi",
      "description": "rakovi i losos, sushi riža, goma wakame, nori alge, sezam, badem, pistacija, umak od jagode, tartar, japanese mayo, unagi, kečap",
      "price": 11.5
@@ -288,25 +288,25 @@
    "name": "Sushi burger",
    "items": [
     {
-     "id": "sus0",
+     "id": "c5-0",
      "name": "44. Sushi burger losos",
      "description": "losos, sushi riža, krem sir, avokado, krastavci, sezam, badem, umak od unagi i japanese mayo",
      "price": 10.5
     },
     {
-     "id": "sus1",
+     "id": "c5-1",
      "name": "45. Sushi burger tuna",
      "description": "kuhana tuna, sushi riža, krem sir, avokado, krastavci, sezam, badem, umak od unagi i japanese mayo",
      "price": 10.5
     },
     {
-     "id": "sus2",
+     "id": "c5-2",
      "name": "46. Sushi burger ebi tempura",
      "description": "ebi tempura, sushi riža, krem sir, avokado, krastavci, sezam, badem, umak od unagi i japanese mayo",
      "price": 10.0
     },
     {
-     "id": "sus3",
+     "id": "c5-3",
      "name": "47. Sushi burger piletina",
      "description": "piletina, sushi riža, krem sir, avokado, krastavci, sezam, badem, umak od unagi i japanese mayo",
      "price": 9.0
@@ -317,37 +317,37 @@
    "name": "Hand roll",
    "items": [
     {
-     "id": "han0",
+     "id": "c6-0",
      "name": "48. Hand roll losos",
      "description": "losos, sushi riža, krem sir, mrkva, krastavci, sezam, umak od japanese mayo i unagija",
      "price": 9.5
     },
     {
-     "id": "han1",
+     "id": "c6-1",
      "name": "49. Hand roll ebi tempura",
      "description": "kozice, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija",
      "price": 9.0
     },
     {
-     "id": "han2",
+     "id": "c6-2",
      "name": "50. Hand roll piletina",
      "description": "piletina, sushi riža, krem sir, mrkva, krastavci, sezam, umak od japanese mayo, unagija, huancaina",
      "price": 9.0
     },
     {
-     "id": "han3",
+     "id": "c6-3",
      "name": "51. Hand roll tuna",
      "description": "kuhana tuna i kukuruz, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija",
      "price": 9.5
     },
     {
-     "id": "han4",
+     "id": "c6-4",
      "name": "52. Hand roll rakovi",
      "description": "rakovi i losos, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija",
      "price": 9.5
     },
     {
-     "id": "han5",
+     "id": "c6-5",
      "name": "53. Hand roll unagi",
      "description": "unagi, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija",
      "price": 9.5
@@ -359,37 +359,37 @@
    "name": "Panko hand roll",
    "items": [
     {
-     "id": "pan0",
+     "id": "c7-0",
      "name": "54. Hand roll losos",
      "description": "pohani losos, sushi riža, krem sir, mrkva, krastavci, sezam, umak od japanese mayo i unagija",
      "price": 9.0
     },
     {
-     "id": "pan1",
+     "id": "c7-1",
      "name": "55. Hand roll ebi tempura",
      "description": "pohane kozice, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija",
      "price": 8.5
     },
     {
-     "id": "pan2",
+     "id": "c7-2",
      "name": "56. Hand roll piletina",
      "description": "pohana piletina, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo, unagija, huancaina",
      "price": 8.5
     },
     {
-     "id": "pan3",
+     "id": "c7-3",
      "name": "57. Hand roll tuna",
      "description": "pohana kuhana tuna i kukuruz, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija",
      "price": 9.0
     },
     {
-     "id": "pan4",
+     "id": "c7-4",
      "name": "58. Hand roll rakovi",
      "description": "pohani rakovi i losos, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija",
      "price": 9.0
     },
     {
-     "id": "pan5",
+     "id": "c7-5",
      "name": "59. Hand roll unagi",
      "description": "pohani unagi, sushi riža, krem sir, mrkva, krastavci, sezam, avokado, umak od japanese mayo i unagija",
      "price": 9.0
@@ -401,19 +401,19 @@
    "name": "Bao",
    "items": [
     {
-     "id": "bao0",
+     "id": "c8-0",
      "name": "60. Bao buns piletina (2 kom)",
      "description": "piletina, salata, mrkva, krastavci, goma wakame, badem, umak od teriyaki, majoneza, kečap",
      "price": 7.5
     },
     {
-     "id": "bao1",
+     "id": "c8-1",
      "name": "61. Bao buns patka (2 kom)",
      "description": "patka, salata, mrkva, krastavac, goma wakame, badem, umak od teriyaki, majoneza, kečap",
      "price": 8.0
     },
     {
-     "id": "bao2",
+     "id": "c8-2",
      "name": "62. Bao buns kozice (2 kom)",
      "description": "kozice, salata, mrkva, krastavci, goma wakame, badem, umak od teriyaki, majoneza, kečap",
      "price": 8.0
@@ -424,37 +424,37 @@
    "name": "Palačinke i rou jia mo",
    "items": [
     {
-     "id": "pal0",
+     "id": "c9-0",
      "name": "63. Pržena palačinka s kozicama",
      "description": "kozice, jaja, krastavci, mladi luk, sezam, umak od teriyakija i unagi",
      "price": 7.5
     },
     {
-     "id": "pal1",
+     "id": "c9-1",
      "name": "64. Pržena palačinka s piletinom",
      "description": "piletina, jaja, mladi luk, krastavci, sezam, umak od teriyakija i unagi",
      "price": 7.0
     },
     {
-     "id": "pal2",
+     "id": "c9-2",
      "name": "65. Pržena palačinka s patkom",
      "description": "patka, jaja, mladi luk, krastavci, sezam, umak od teriyakija i unagi",
      "price": 7.5
     },
     {
-     "id": "pal3",
+     "id": "c9-3",
      "name": "66. Rou jia mo od piletine",
      "description": "piletina, krastavci, umak od teriyakija i unagi",
      "price": 7.0
     },
     {
-     "id": "pal4",
+     "id": "c9-4",
      "name": "67. Rou jia mo od patke",
      "description": "patka, krastavci, umak od teriyakija i unagi",
      "price": 7.5
     },
     {
-     "id": "pal5",
+     "id": "c9-5",
      "name": "68. Rou jia mo od svinjetine",
      "description": "svinjetina, krastavci, umak od teriyakija i unagi",
      "price": 6.5
@@ -465,19 +465,19 @@
    "name": "Ramen i udon",
    "items": [
     {
-     "id": "ram0",
+     "id": "c10-0",
      "name": "69. Hot ramen",
      "description": "piletina, jaja, salata, rajčice, alge, edamame, sir",
      "price": 13.5
     },
     {
-     "id": "ram1",
+     "id": "c10-1",
      "name": "70. Butak ramen blagi ili ljuti",
      "description": "piletina, jaja, salata, rajčice, alge, edamame, sir",
      "price": 12.5
     },
     {
-     "id": "ram2",
+     "id": "c10-2",
      "name": "71. Udon rezanci",
      "description": "pohana piletina, jaja, salata, krastavci, rajčice",
      "price": 12.5
@@ -488,19 +488,19 @@
    "name": "Piletina i patka",
    "items": [
     {
-     "id": "pil0",
+     "id": "c11-0",
      "name": "72. Hrskava piletina i riža",
      "description": "piletina, riža, vrhnje, mrkva, krastavci, sezam, rajčice, brokula, edamame, salata",
      "price": 10.0
     },
     {
-     "id": "pil1",
+     "id": "c11-1",
      "name": "73. Hrskava patka i riža",
      "description": "patka, riža, mrkva, vrhnje, krastavci, sezam, rajčice, brokula, edamame, salata",
      "price": 12.5
     },
     {
-     "id": "pil2",
+     "id": "c11-2",
      "name": "74. Patka s palačinkom",
      "description": "patka, sushi riža, sezam, krastavci, mladi luk, hoisin umak",
      "price": 20.0
@@ -511,7 +511,7 @@
    "name": "Tao chef sushi pizza",
    "items": [
     {
-     "id": "tao0",
+     "id": "c12-0",
      "name": "8888. Tao chef sushi pizza",
      "description": "tuna, losos, piletina, ebi tempura, sushi riža, nori alge, crvena rotkvica, avokado, pistacije, krema sir, kukuruz, goma wakame, rajčica, krastavac, masline, sezame, pahuljice od palamide, umak od tisuću otoka, avokado, japanski mayo, burger umak, unagi, tartar",
      "price": 29.0
@@ -523,43 +523,43 @@
    "name": "Desert",
    "items": [
     {
-     "id": "des0",
+     "id": "c13-0",
      "name": "75. Mochi (4 kom)",
      "description": "",
      "price": 6.5
     },
     {
-     "id": "des1",
+     "id": "c13-1",
      "name": "76. Pohani sladoled vanilija ili čokolada",
      "description": "",
      "price": 4.0
     },
     {
-     "id": "des2",
+     "id": "c13-2",
      "name": "77. Bao krema od jaja (3 kom)",
      "description": "",
      "price": 3.0
     },
     {
-     "id": "des3",
+     "id": "c13-3",
      "name": "78. Bao krema od crvenog graha (2 kom)",
      "description": "",
      "price": 3.0
     },
     {
-     "id": "des4",
+     "id": "c13-4",
      "name": "79. Peciva od bundeve (4 kom)",
      "description": "",
      "price": 5.0
     },
     {
-     "id": "des5",
+     "id": "c13-5",
      "name": "80. Sezam loptica (4 kom)",
      "description": "",
      "price": 5.0
     },
     {
-     "id": "des6",
+     "id": "c13-6",
      "name": "81. Melona mango sladoled",
      "description": "",
      "price": 3.0
@@ -570,31 +570,31 @@
    "name": "Umaci",
    "items": [
     {
-     "id": "uma0",
+     "id": "c14-0",
      "name": "Majoneza",
      "description": "",
      "price": 1.0
     },
     {
-     "id": "uma1",
+     "id": "c14-1",
      "name": "Kečap",
      "description": "",
      "price": 1.0
     },
     {
-     "id": "uma2",
+     "id": "c14-2",
      "name": "Thousand island preljev",
      "description": "",
      "price": 1.0
     },
     {
-     "id": "uma3",
+     "id": "c14-3",
      "name": "Slatko-ljuti",
      "description": "",
      "price": 1.0
     },
     {
-     "id": "uma4",
+     "id": "c14-4",
      "name": "Cezar preljev",
      "description": "",
      "price": 1.0
@@ -605,85 +605,85 @@
    "name": "Sokovi",
    "items": [
     {
-     "id": "sok0",
+     "id": "c15-0",
      "name": "Coca-Cola 0,25 l",
      "description": "",
      "price": 3.2
     },
     {
-     "id": "sok1",
+     "id": "c15-1",
      "name": "Coca-Cola Zero 0,25 l",
      "description": "",
      "price": 3.2
     },
     {
-     "id": "sok2",
+     "id": "c15-2",
      "name": "Fanta 0,25 l",
      "description": "",
      "price": 3.2
     },
     {
-     "id": "sok3",
+     "id": "c15-3",
      "name": "Bitter lemon 0,25 l",
      "description": "",
      "price": 3.2
     },
     {
-     "id": "sok4",
+     "id": "c15-4",
      "name": "Tangerina 0,25 l",
      "description": "",
      "price": 3.2
     },
     {
-     "id": "sok5",
+     "id": "c15-5",
      "name": "Sprite 0,25 l",
      "description": "",
      "price": 3.2
     },
     {
-     "id": "sok6",
+     "id": "c15-6",
      "name": "Fuze Tea ledeni čaj 0,25 l",
      "description": "",
      "price": 3.2
     },
     {
-     "id": "sok7",
+     "id": "c15-7",
      "name": "Cappy juice 0,2 l",
      "description": "",
      "price": 3.2
     },
     {
-     "id": "sok8",
+     "id": "c15-8",
      "name": "Hidra 0,5 l",
      "description": "",
      "price": 3.5
     },
     {
-     "id": "sok9",
+     "id": "c15-9",
      "name": "Romerquelle obična 0,33 l",
      "description": "",
      "price": 2.5
     },
     {
-     "id": "sok10",
+     "id": "c15-10",
      "name": "Romerquelle gazirana 0,33 l",
      "description": "",
      "price": 2.5
     },
     {
-     "id": "sok11",
+     "id": "c15-11",
      "name": "Romerquelle limunska trava 0,33 l",
      "description": "",
      "price": 2.5
     },
     {
-     "id": "sok12",
+     "id": "c15-12",
      "name": "Kineski sok 0,31–0,5 l",
      "description": "",
      "price": 3.5
     },
     {
-     "id": "sok13",
+     "id": "c15-13",
      "name": "Kineski sok 0,9 l",
      "description": "",
      "price": 6.5
@@ -694,55 +694,55 @@
    "name": "Pivo",
    "items": [
     {
-     "id": "piv0",
+     "id": "c16-0",
      "name": "Točeni Heineken 0,25 l",
      "description": "",
      "price": 3.0
     },
     {
-     "id": "piv1",
+     "id": "c16-1",
      "name": "Točeni Heineken 0,5 l",
      "description": "",
      "price": 4.5
     },
     {
-     "id": "piv2",
+     "id": "c16-2",
      "name": "Karlovačko 0,5 l",
      "description": "",
      "price": 3.2
     },
     {
-     "id": "piv3",
+     "id": "c16-3",
      "name": "Tsingtao 0,33 l",
      "description": "",
      "price": 3.0
     },
     {
-     "id": "piv4",
+     "id": "c16-4",
      "name": "Tsingtao 0,64 l",
      "description": "",
      "price": 4.5
     },
     {
-     "id": "piv5",
+     "id": "c16-5",
      "name": "Zhujiang 0,6 l",
      "description": "",
      "price": 4.5
     },
     {
-     "id": "piv6",
+     "id": "c16-6",
      "name": "Asahi 0,5 l",
      "description": "",
      "price": 5.0
     },
     {
-     "id": "piv7",
+     "id": "c16-7",
      "name": "Kirin Ichiban 0,5 l",
      "description": "",
      "price": 5.0
     },
     {
-     "id": "piv8",
+     "id": "c16-8",
      "name": "Sapporo 0,65 l",
      "description": "",
      "price": 6.5
@@ -753,31 +753,31 @@
    "name": "Rakija",
    "items": [
     {
-     "id": "rak0",
+     "id": "c17-0",
      "name": "Sake 175 ml",
      "description": "",
      "price": 4.0
     },
     {
-     "id": "rak1",
+     "id": "c17-1",
      "name": "Takara plum 175 ml",
      "description": "",
      "price": 5.5
     },
     {
-     "id": "rak2",
+     "id": "c17-2",
      "name": "Jinko 350 ml",
      "description": "",
      "price": 12.5
     },
     {
-     "id": "rak3",
+     "id": "c17-3",
      "name": "Green plum wine 750 ml",
      "description": "",
      "price": 22.0
     },
     {
-     "id": "rak4",
+     "id": "c17-4",
      "name": "Peach wine 750 ml",
      "description": "",
      "price": 22.0
@@ -788,25 +788,25 @@
    "name": "Vino",
    "items": [
     {
-     "id": "vin0",
+     "id": "c18-0",
      "name": "Bijelo: Malavayija Tomaz Avangarde 0,75 l",
      "description": "",
      "price": 29.0
     },
     {
-     "id": "vin1",
+     "id": "c18-1",
      "name": "Bijelo: Josić Graševina 0,75 l",
      "description": "",
      "price": 29.0
     },
     {
-     "id": "vin2",
+     "id": "c18-2",
      "name": "Crno: Josić Cuvée 0,75 l",
      "description": "",
      "price": 35.0
     },
     {
-     "id": "vin3",
+     "id": "c18-3",
      "name": "Crno: Korlat 0,75 l",
      "description": "",
      "price": 35.0
@@ -817,19 +817,19 @@
    "name": "Kava",
    "items": [
     {
-     "id": "kav0",
+     "id": "c19-0",
      "name": "Espresso",
      "description": "",
      "price": 1.8
     },
     {
-     "id": "kav1",
+     "id": "c19-1",
      "name": "Kava s mlijekom",
      "description": "",
      "price": 2.0
     },
     {
-     "id": "kav2",
+     "id": "c19-2",
      "name": "Cappuccino",
      "description": "",
      "price": 2.0

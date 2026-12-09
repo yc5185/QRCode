@@ -5,7 +5,7 @@ def sec(name, rows, note=None):
     for i, r in enumerate(rows):
         n, d, p = (r + ("",))[:3] if len(r) == 2 else r
         if len(r) == 2: n, p, d = r[0], r[1], ""
-        s["items"].append({"id": f"{name[:3].lower()}{i}", "name": n, "description": d, "price": p})
+        s["items"].append({"id": f"c{len(C)}-{i}", "name": n, "description": d, "price": p})
     return s
 C = []
 C.append(sec("Predjela", [
