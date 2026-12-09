@@ -4,21 +4,52 @@
 <title>Tao of Chef – Jelovnik</title>
 <style>
 html,body{margin:0;height:100%;background:#111;overflow:hidden;font-family:system-ui,sans-serif;touch-action:manipulation}
-#wrap{height:100%;height:100dvh;display:flex;align-items:center;justify-content:center;padding:10px 10px 52px;box-sizing:border-box}
+#wrap{height:100%;height:100dvh;display:flex;align-items:center;justify-content:center;padding:70px 10px 52px;box-sizing:border-box}
 #book{margin:0 auto}
 .page{background:#1b1b1b;overflow:hidden}
 .page img{width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none;pointer-events:none}
 #bar{position:fixed;bottom:8px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:12px;color:#fff;font-size:14px}
 #bar button{height:38px;min-width:38px;border-radius:19px;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:18px;cursor:pointer;padding:0 10px}
 #count{background:rgba(0,0,0,.6);padding:4px 12px;border-radius:999px}
-#hint{position:fixed;top:10px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.7);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px;transition:opacity .6s;pointer-events:none;white-space:nowrap}
+#hint{position:fixed;top:72px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.7);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px;transition:opacity .6s;pointer-events:none;white-space:nowrap}
 #zoom{position:fixed;inset:0;background:#000;display:none;z-index:50;overflow:hidden;touch-action:none}
 #zoom.open{display:block}
 #zimg{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none}
 #zclose{position:fixed;top:10px;right:10px;z-index:51;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.25);color:#fff;font-size:24px}
 #zbar{position:fixed;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:12px;z-index:51}
 #zbar button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.25);color:#fff;font-size:24px}
+
+html,body{background:#000}
+#top{position:fixed;top:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:center;z-index:20;background:#000}
+#top img{height:56px;width:auto}
+#burger{position:absolute;left:10px;top:12px;width:40px;height:40px;border:0;border-radius:10px;background:rgba(255,255,255,.12);cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+#burger i{display:block;width:20px;height:2px;background:#fff;border-radius:1px}
+#toc{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.55);display:none}
+#toc.open{display:block}
+#toc nav{position:absolute;top:0;left:0;bottom:0;width:min(78vw,300px);background:#151515;color:#fff;overflow-y:auto;padding:14px 0;box-shadow:4px 0 20px rgba(0,0,0,.5)}
+#toc h2{font-size:15px;font-weight:600;margin:0 16px 8px;color:#e05a4f;letter-spacing:.5px;text-transform:uppercase}
+#toc ul{list-style:none;margin:0;padding:0}
+#toc button{width:100%;text-align:left;background:none;border:0;color:#fff;font:inherit;font-size:16px;padding:11px 16px;display:flex;gap:12px;cursor:pointer}
+#toc button span{color:#888;min-width:20px;text-align:right}
+#toc button.cur{background:rgba(224,90,79,.18)}
 </style></head><body>
+<header id="top"><button id="burger" aria-label="Sadržaj"><i></i><i></i><i></i></button><img src="logo.jpg" alt="Tao of Chef"></header>
+<div id="toc"><nav><h2>Sadržaj</h2><ul>
+<li><button data-p="0"><span>1</span>Predjela 1–10</button></li>
+<li><button data-p="1"><span>2</span>Predjela 11–20</button></li>
+<li><button data-p="2"><span>3</span>Salata</button></li>
+<li><button data-p="3"><span>4</span>Taco</button></li>
+<li><button data-p="4"><span>5</span>Poke bowl</button></li>
+<li><button data-p="5"><span>6</span>Sushi krafna · Sushi burger</button></li>
+<li><button data-p="6"><span>7</span>Hand roll</button></li>
+<li><button data-p="7"><span>8</span>Panko hand roll</button></li>
+<li><button data-p="8"><span>9</span>Bao · Palačinke</button></li>
+<li><button data-p="9"><span>10</span>Ramen · Piletina i patka</button></li>
+<li><button data-p="10"><span>11</span>Sushi pizza · Desert · Umaci</button></li>
+<li><button data-p="11"><span>12</span>Pića</button></li>
+<li><button data-p="12"><span>13</span>Bubble tea 1–14</button></li>
+<li><button data-p="13"><span>14</span>Bubble tea 15–27</button></li>
+</ul></nav></div>
 <div id="wrap"><div id="book">
 <div class="page"><img src="pages/page-01.jpg" alt="Jelovnik, stranica 1"></div>
 <div class="page"><img src="pages/page-02.jpg" alt="Jelovnik, stranica 2"></div>
@@ -61,6 +92,17 @@ book.on('flip', upd); book.on('changeOrientation', upd); upd();
 $('prev').onclick = () => book.flipPrev();
 $('next').onclick = () => book.flipNext();
 setTimeout(() => $('hint').style.opacity = 0, 4000);
+const T = $('toc');
+$('burger').onclick = () => {
+  const i = book.getCurrentPageIndex();
+  T.querySelectorAll('button').forEach(b => b.classList.toggle('cur', +b.dataset.p === i));
+  T.classList.add('open');
+};
+T.onclick = e => {
+  const b = e.target.closest('button[data-p]');
+  T.classList.remove('open');
+  if (b) { book.turnToPage(+b.dataset.p); upd(); }
+};
 
 // ---- zoom viewer: pinch, drag, double-tap, +/- ----
 const Z = $('zoom'), img = $('zimg');
@@ -132,6 +174,7 @@ $('wrap').addEventListener('mouseup', e => {
 }, true);
 document.onkeydown = e => {
   if (Z.classList.contains('open')) { if (e.key === 'Escape') Z.classList.remove('open'); return; }
+  if (e.key === 'Escape') T.classList.remove('open');
   if (e.key === 'ArrowRight') book.flipNext(); if (e.key === 'ArrowLeft') book.flipPrev();
 };
 </script>
