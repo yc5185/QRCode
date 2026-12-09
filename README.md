@@ -10,4 +10,4 @@ The page guests see when they scan the QR code: https://yc5185.github.io/QRCode/
 
 When you change anything, update the `build` number in `index.html` (and the `?v=` on image links) so phones that already opened the menu reload the new version.
 
-Note: vendor/page-flip.browser.js is patched (flipPrev used x:10 instead of the book's left edge, which broke going back when the book is centred).
+Note: vendor/page-flip.browser.js is patched (flipNext/flipPrev ignored the book's left/top offset, which broke the arrows and going back when the book is centred).
